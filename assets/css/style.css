@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overscroll-behavior: none;
+}
+
+body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: beige;
+  height: 100vh;
+}
+
+.card-wrapper {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  margin: 50px auto;
+}
+
+.card-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* background-color: rgb(176, 224, 180); */
+  /* margin-top: 100px; */
+}
+
+.card-profile {
+  position: absolute;
+  /* z-index: 0; */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease, opacity 0.3s ease, border 0.2s ease;
+  /* background: url("../imgs/img-6.jpg"); */
+  border-radius: 10px;
+  cursor: grab;
+  /* translate: 10px 10px; */
+}
+
+.card-profile:active {
+  cursor: grabbing;
+}
+
+/* .card-info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: #fff;
+} */
+
+.card-name {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: #fff;
+
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.btn-container {
+  margin-top: -15px;
+  width: 100%;
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.btn-dislike,
+.btn-like {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: none;
+  border: #fff 1px solid;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  /* background: red; */
+  transition: transform 0.2s ease;
+}
+
+.btn-dislike:hover,
+.btn-like:hover {
+  cursor: pointer;
+}
+
+.btn-like:hover,
+.btn-like.active {
+  background: rgb(66, 164, 66);
+  transform: scale(1.1);
+}
+
+.btn-dislike:hover,
+.btn-dislike.active {
+  background: rgb(179, 76, 76);
+  transform: scale(1.1);
+}
+
+.btn-container i {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+}
+
+.btn-like i {
+  color: red;
+}
+
+.btn-dislike i {
+  color: rgb(40, 23, 226);
+}
